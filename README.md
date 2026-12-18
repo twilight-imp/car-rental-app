@@ -22,7 +22,7 @@
 | `grpc-pricing` | gRPC-сервис расчёта стоимости | localhost:9090 (gRPC) |
 | `analytics-service` | обработка событий бронирований: логирование, идемпотентность, dead-letter очередь | внутри Docker-сети, :8082 |
 | `notification-service` | подписка на события и рассылка уведомлений по WebSocket | ws://localhost:8083/ws/notifications |
-| `events-contract` | общие события | — |
+| `events-contract` | общие события | – |
 
 Инфраструктура из `docker-compose.yml`: PostgreSQL 15 (`:5433`), RabbitMQ (`:5672`, консоль `:15672`), Zipkin (`:9411`), Prometheus (`:9091`), Grafana (`:3000`, `admin`/`admin`), Jenkins (`:8088`).
 
@@ -43,6 +43,6 @@ git clone https://github.com/twilight-imp/car-rental-app.git
 cd car-rental-app
 docker compose up --build -d
 ```
-После запуска: API — http://localhost:8080/api, Swagger — http://localhost:8080/swagger-ui.html, GraphQL — http://localhost:8080/graphql, WebSocket — ws://localhost:8083/ws/notifications.
+После запуска: API – http://localhost:8080/api, Swagger – http://localhost:8080/swagger-ui.html, GraphQL – http://localhost:8080/graphql, WebSocket – ws://localhost:8083/ws/notifications.
 
 
