@@ -18,7 +18,7 @@
 | Компонент | Назначение | Доступ |
 |---|---|---|
 | `car-rental` | основное приложение: REST/GraphQL API, бизнес-логика бронирований, публикация событий | http://localhost:8080 |
-| `car-rental-api` | модуль контрактов: интерфейсы REST-контроллеров, DTO, GraphQL-схема | — |
+| `car-rental-api` | модуль контрактов: интерфейсы REST-контроллеров, DTO, GraphQL-схема | – |
 | `grpc-pricing` | gRPC-сервис расчёта стоимости | localhost:9090 (gRPC) |
 | `analytics-service` | обработка событий бронирований: логирование, идемпотентность, dead-letter очередь | внутри Docker-сети, :8082 |
 | `notification-service` | подписка на события и рассылка уведомлений по WebSocket | ws://localhost:8083/ws/notifications |
